@@ -1,0 +1,186 @@
+/* Services layout — shared by all /services/* pages */
+
+.servicesLayout {
+  min-height: 100%;
+}
+
+.servicesBanner {
+  background: linear-gradient(135deg, #0f172a 0%, #1e293b 100%);
+  color: #f9fafb;
+  padding: 3rem 1rem 3.5rem;
+  border-bottom: 1px solid rgba(148, 163, 184, 0.2);
+}
+
+.servicesBannerInner {
+  max-width: 1140px;
+  margin: 0 auto;
+}
+
+.servicesBannerTitle {
+  font-size: clamp(1.75rem, 3.5vw, 2.5rem);
+  font-weight: 700;
+  line-height: 1.2;
+  margin-bottom: 0.5rem;
+}
+
+.servicesBannerSubtitle {
+  font-size: 1rem;
+  color: #94a3b8;
+  max-width: 560px;
+}
+
+.servicesMain {
+  padding: 2.5rem 1rem 4rem;
+  background-color: #f9fafb;
+}
+
+.servicesMainInner {
+  max-width: 1140px;
+  margin: 0 auto;
+}
+
+/* Services index — list/grid */
+
+.pageLead {
+  font-size: 1rem;
+  line-height: 1.75;
+  color: #4b5563;
+  margin-bottom: 2rem;
+  max-width: 640px;
+}
+
+.serviceGrid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1.5rem;
+}
+
+.serviceCard {
+  display: block;
+  padding: 1.5rem 1.5rem;
+  background: #ffffff;
+  border: 1px solid #e5e7eb;
+  border-radius: 0.75rem;
+  box-shadow: 0 4px 20px rgba(15, 23, 42, 0.06);
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.serviceCard:hover {
+  border-color: #0ea5e9;
+  box-shadow: 0 8px 30px rgba(14, 165, 233, 0.12);
+}
+
+.serviceCardTitle {
+  font-size: 1.15rem;
+  font-weight: 600;
+  color: #111827;
+  margin-bottom: 0.35rem;
+}
+
+.serviceCardTag {
+  font-size: 0.8rem;
+  font-weight: 500;
+  color: #0ea5e9;
+  margin-bottom: 0.6rem;
+}
+
+.serviceCardDescription {
+  font-size: 0.9rem;
+  line-height: 1.65;
+  color: #4b5563;
+  margin-bottom: 0.75rem;
+}
+
+.serviceCardCta {
+  font-size: 0.9rem;
+  font-weight: 500;
+  color: #0ea5e9;
+}
+
+@media (max-width: 768px) {
+  .serviceGrid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+/* Single service show page */
+
+.serviceDetail {
+  max-width: 720px;
+}
+
+.serviceDetailBack {
+  display: inline-flex;
+  align-items: center;
+  font-size: 0.9rem;
+  color: #0ea5e9;
+  margin-bottom: 1.5rem;
+}
+
+.serviceDetailBack:hover {
+  text-decoration: underline;
+}
+
+.serviceDetailTag {
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: #0ea5e9;
+  margin-bottom: 0.5rem;
+}
+
+.serviceDetailTitle {
+  font-size: clamp(1.75rem, 3vw, 2.25rem);
+  font-weight: 700;
+  line-height: 1.2;
+  color: #111827;
+  margin-bottom: 1.25rem;
+}
+
+.serviceDetailIntro {
+  font-size: 1.05rem;
+  line-height: 1.8;
+  color: #4b5563;
+  margin-bottom: 1.75rem;
+}
+
+.serviceDetailSectionTitle {
+  font-size: 1rem;
+  font-weight: 600;
+  color: #111827;
+  margin-bottom: 0.75rem;
+}
+
+.serviceDetailList {
+  padding-left: 1.25rem;
+  font-size: 0.98rem;
+  line-height: 1.8;
+  color: #4b5563;
+  display: grid;
+  gap: 0.35rem;
+}
+
+.serviceDetailList li::marker {
+  color: #0ea5e9;
+}
+
+.serviceDetailCta {
+  margin-top: 2rem;
+  padding-top: 1.5rem;
+  border-top: 1px solid #e5e7eb;
+}
+
+.serviceDetailCtaLink {
+  display: inline-flex;
+  align-items: center;
+  padding: 0.6rem 1.2rem;
+  border-radius: 999px;
+  background: linear-gradient(90deg, #0ea5e9, #22c55e);
+  color: #ffffff;
+  font-size: 0.9rem;
+  font-weight: 600;
+  transition: filter 0.2s ease;
+}
+
+.serviceDetailCtaLink:hover {
+  filter: brightness(1.05);
+}
