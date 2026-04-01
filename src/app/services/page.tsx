@@ -1,5 +1,12 @@
-import { SERVICES } from "./data";
+import Link from "next/link";
+import { SERVICES } from "../../components/services/data";
 import styles from "./services.module.css";
+
+export async function generateMetadata() {
+  return {
+    title: "YetFix | Services",
+  };
+}
 
 export default function ServicesPage() {
   return (
@@ -11,7 +18,7 @@ export default function ServicesPage() {
       </p>
       <div className={styles.serviceGrid}>
         {SERVICES.map((service) => (
-          <a
+          <Link
             key={service.slug}
             href={`/services/${service.slug}`}
             className={styles.serviceCard}
@@ -19,8 +26,8 @@ export default function ServicesPage() {
             <h2 className={styles.serviceCardTitle}>{service.title}</h2>
             <p className={styles.serviceCardTag}>{service.tag}</p>
             <p className={styles.serviceCardDescription}>{service.description}</p>
-            <span className={styles.serviceCardCta}>Learn more →</span>
-          </a>
+            <Link href={`/services/${service.slug}`} className={styles.serviceCardCta}>Learn more →</Link>
+          </Link>
         ))}
       </div>
     </>

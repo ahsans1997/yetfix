@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { SERVICES } from "@/app/services/data";
+import { SERVICES } from "@/components/services/data";
 
 export default function Footer() {
   return (
